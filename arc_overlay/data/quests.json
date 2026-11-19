@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-31T09:40:33Z",
+  "generated_at": "2026-11-19T11:41:55Z",
   "source": "Квесты и предметы: github.com/RaidTheory/arcraiders-data (MIT) и arctracker.io. Гайды и скриншоты: arcraiders.wiki (CC BY-SA 4.0). Карты и места: github.com/tyler45455/Arc-Raiders-hub (данные arcraiders.wiki, CC BY-SA 4.0). Игровые материалы © Embark Studios AB.",
   "maps": [
     {
@@ -2300,8 +2300,7 @@
       "hints": [],
       "wiki_url": "https://arcraiders.wiki/wiki/Empathetic_Prototypes",
       "next": [
-        "when_everything_falls",
-        "where_everything_falls"
+        "when_everything_falls"
       ],
       "previous": [
         "someone_elses_shoes"
@@ -2915,7 +2914,7 @@
         "nothing_ventured"
       ],
       "places": [],
-      "steam_url": null,
+      "steam_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3672641520#9497982",
       "guide": null,
       "video_url": "https://www.youtube.com/results?search_query=ARC+Raiders+Nothing+Gained+quest+guide"
     },
@@ -2959,7 +2958,7 @@
       ],
       "previous": [],
       "places": [],
-      "steam_url": null,
+      "steam_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3672641520#9486674",
       "guide": null,
       "video_url": "https://www.youtube.com/results?search_query=ARC+Raiders+Nothing+Ventured+quest+guide"
     },
@@ -3578,14 +3577,7 @@
         "Picking Up The Pieces"
       ],
       "trader": "Шани",
-      "locations": [
-        "dam_battlegrounds",
-        "the_blue_gate",
-        "the_spaceport",
-        "riven_tides",
-        "stella_montis",
-        "buried_city"
-      ],
+      "locations": [],
       "one_round": false,
       "required_items": [],
       "steps": [
@@ -7202,7 +7194,7 @@
           "step": 3
         }
       ],
-      "steam_url": null,
+      "steam_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3672641520#9500292",
       "guide": null,
       "video_url": "https://www.youtube.com/results?search_query=ARC+Raiders+The+First+Nomads+quest+guide"
     },
@@ -7646,7 +7638,53 @@
         }
       ],
       "steam_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3672641520#9369663",
-      "guide": null,
+      "guide": {
+        "text": [],
+        "images": [
+          {
+            "file": "guides/when_everything_falls/7a70dcb16a64.jpg",
+            "caption": "Security Booth Photo",
+            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Security_Booth_.jpg",
+            "original": "https://arcraiders.wiki/w/images/8/81/Quest_Everything_Falls_Photo_Security_Booth_.jpg"
+          },
+          {
+            "file": "guides/when_everything_falls/98f81a52201c.jpg",
+            "caption": "Reinforced Bus Photo",
+            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Reinforced_Bus.jpg",
+            "original": "https://arcraiders.wiki/w/images/9/91/Quest_Everything_Falls_Photo_Reinforced_Bus.jpg"
+          },
+          {
+            "file": "guides/when_everything_falls/2179b21f9be5.jpg",
+            "caption": "Breach in the Wall Photo",
+            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Wall_Breach.jpg",
+            "original": "https://arcraiders.wiki/w/images/5/55/Quest_Everything_Falls_Photo_Wall_Breach.jpg"
+          },
+          {
+            "file": "guides/when_everything_falls/c16d5b4b7bbd.jpg",
+            "caption": "Security Room Photo",
+            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Security_Room.jpg",
+            "original": "https://arcraiders.wiki/w/images/f/f6/Quest_Everything_Falls_Photo_Security_Room.jpg"
+          },
+          {
+            "file": "guides/when_everything_falls/c9e665726155.jpg",
+            "caption": "Port A Photo",
+            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Port_A.jpg",
+            "original": "https://arcraiders.wiki/w/images/0/0b/Quest_Everything_Falls_Photo_Port_A.jpg"
+          },
+          {
+            "file": "guides/when_everything_falls/76d2c9f8536d.jpg",
+            "caption": "Control Room Photo",
+            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Control_Room.jpg",
+            "original": "https://arcraiders.wiki/w/images/e/ea/Quest_Everything_Falls_Photo_Control_Room.jpg"
+          },
+          {
+            "file": "guides/when_everything_falls/c9973d0a453a.jpg",
+            "caption": "Launch Platform Photo",
+            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Launch_Platform.jpg",
+            "original": "https://arcraiders.wiki/w/images/5/5f/Quest_Everything_Falls_Photo_Launch_Platform.jpg"
+          }
+        ]
+      },
       "video_url": "https://www.youtube.com/results?search_query=ARC+Raiders+When+Everything+Falls+quest+guide"
     },
     {
@@ -7818,113 +7856,6 @@
         ]
       },
       "video_url": "https://www.youtube.com/results?search_query=ARC+Raiders+Worth+Your+Salt+quest+guide"
-    },
-    {
-      "id": "where_everything_falls",
-      "name": "Where Everything Falls",
-      "official_name": false,
-      "aliases": [
-        "Where Everything Falls"
-      ],
-      "trader": "Шани",
-      "locations": [
-        "the_spaceport"
-      ],
-      "one_round": false,
-      "required_items": [],
-      "steps": [
-        "Go to the Water Towers",
-        "Photograph a Security Booth",
-        "Photograph a reinforced bus",
-        "Photograph the breach in the walls",
-        "Photograph the Arrival Building security room",
-        "Photograph Port A of the Launch Towers",
-        "Photograph the Launch Towers control room",
-        "Photograph the launch platform"
-      ],
-      "hints": [],
-      "wiki_url": "https://arcraiders.wiki/wiki/Where_Everything_Falls",
-      "next": [],
-      "previous": [],
-      "places": [
-        {
-          "map": "the_spaceport",
-          "name": "Water Towers",
-          "x": 0.042,
-          "y": 0.345,
-          "step": 0
-        },
-        {
-          "map": "the_spaceport",
-          "name": "Arrival Building",
-          "x": 0.328,
-          "y": 0.2933,
-          "step": 4
-        },
-        {
-          "map": "the_spaceport",
-          "name": "Launch Towers",
-          "x": 0.458,
-          "y": 0.4228,
-          "step": 5
-        },
-        {
-          "map": "the_spaceport",
-          "name": "Launch Towers",
-          "x": 0.458,
-          "y": 0.4228,
-          "step": 6
-        }
-      ],
-      "steam_url": null,
-      "guide": {
-        "text": [],
-        "images": [
-          {
-            "file": "guides/where_everything_falls/7a70dcb16a64.jpg",
-            "caption": "Security Booth Photo",
-            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Security_Booth_.jpg",
-            "original": "https://arcraiders.wiki/w/images/8/81/Quest_Everything_Falls_Photo_Security_Booth_.jpg"
-          },
-          {
-            "file": "guides/where_everything_falls/98f81a52201c.jpg",
-            "caption": "Reinforced Bus Photo",
-            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Reinforced_Bus.jpg",
-            "original": "https://arcraiders.wiki/w/images/9/91/Quest_Everything_Falls_Photo_Reinforced_Bus.jpg"
-          },
-          {
-            "file": "guides/where_everything_falls/2179b21f9be5.jpg",
-            "caption": "Breach in the Wall Photo",
-            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Wall_Breach.jpg",
-            "original": "https://arcraiders.wiki/w/images/5/55/Quest_Everything_Falls_Photo_Wall_Breach.jpg"
-          },
-          {
-            "file": "guides/where_everything_falls/c16d5b4b7bbd.jpg",
-            "caption": "Security Room Photo",
-            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Security_Room.jpg",
-            "original": "https://arcraiders.wiki/w/images/f/f6/Quest_Everything_Falls_Photo_Security_Room.jpg"
-          },
-          {
-            "file": "guides/where_everything_falls/c9e665726155.jpg",
-            "caption": "Port A Photo",
-            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Port_A.jpg",
-            "original": "https://arcraiders.wiki/w/images/0/0b/Quest_Everything_Falls_Photo_Port_A.jpg"
-          },
-          {
-            "file": "guides/where_everything_falls/76d2c9f8536d.jpg",
-            "caption": "Control Room Photo",
-            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Control_Room.jpg",
-            "original": "https://arcraiders.wiki/w/images/e/ea/Quest_Everything_Falls_Photo_Control_Room.jpg"
-          },
-          {
-            "file": "guides/where_everything_falls/c9973d0a453a.jpg",
-            "caption": "Launch Platform Photo",
-            "source": "https://arcraiders.wiki/wiki/File:Quest_Everything_Falls_Photo_Launch_Platform.jpg",
-            "original": "https://arcraiders.wiki/w/images/5/5f/Quest_Everything_Falls_Photo_Launch_Platform.jpg"
-          }
-        ]
-      },
-      "video_url": "https://www.youtube.com/results?search_query=ARC+Raiders+Where+Everything+Falls+quest+guide"
     }
   ],
   "items": [
@@ -8298,7 +8229,9 @@
       "en": "Amplified Fragments",
       "value": 500,
       "recycles": {},
-      "found": [],
+      "found": [
+        "ARC"
+      ],
       "drops": []
     },
     {
@@ -17769,7 +17702,9 @@
       "en": "Potted Plant",
       "value": 1000,
       "recycles": {},
-      "found": [],
+      "found": [
+        "Residential"
+      ],
       "drops": []
     },
     {
@@ -20128,7 +20063,7 @@
       "value": 14000,
       "recycles": {
         "power_rod": 1,
-        "rope": 3
+        "steel_cable": 2
       },
       "found": [],
       "drops": [],
