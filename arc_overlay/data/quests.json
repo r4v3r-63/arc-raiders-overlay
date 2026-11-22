@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T11:41:55Z",
+  "generated_at": "2026-11-22T11:26:58Z",
   "source": "Квесты и предметы: github.com/RaidTheory/arcraiders-data (MIT) и arctracker.io. Гайды и скриншоты: arcraiders.wiki (CC BY-SA 4.0). Карты и места: github.com/tyler45455/Arc-Raiders-hub (данные arcraiders.wiki, CC BY-SA 4.0). Игровые материалы © Embark Studios AB.",
   "maps": [
     {
@@ -1714,7 +1714,7 @@
       "one_round": false,
       "required_items": [],
       "steps": [
-        "Доберитесь до наблюдательной вышки на центральном холме.",
+        "Доберитесь до наблюдательной вышки на холме Мулатьерра.",
         "Поделитесь геолокацией с верхушки вышки.",
         "Обнаружьте 3 машины ARC с наблюдательной вышки.",
         "Доберитесь до старого рейдерского лагеря у отеля с видом на пляж.",
@@ -14271,6 +14271,15 @@
       "drops": []
     },
     {
+      "id": "golden_olive",
+      "name": "Золотой оливковый",
+      "en": "Golden Olive",
+      "value": 5000,
+      "recycles": {},
+      "found": [],
+      "drops": []
+    },
+    {
       "id": "grappling_hook",
       "name": "Абордажный крюк",
       "en": "Grappling Hook",
@@ -21085,7 +21094,7 @@
     },
     {
       "id": "surge_shield_recharger",
-      "name": "Устройство для мгновенной перезарядки щита",
+      "name": "Импульсная перезарядка щита",
       "en": "Surge Shield Recharger",
       "value": 1200,
       "recycles": {
