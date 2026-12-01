@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T11:26:58Z",
+  "generated_at": "2026-12-01T21:07:33Z",
   "source": "Квесты и предметы: github.com/RaidTheory/arcraiders-data (MIT) и arctracker.io. Гайды и скриншоты: arcraiders.wiki (CC BY-SA 4.0). Карты и места: github.com/tyler45455/Arc-Raiders-hub (данные arcraiders.wiki, CC BY-SA 4.0). Игровые материалы © Embark Studios AB.",
   "maps": [
     {
@@ -16929,7 +16929,9 @@
       "name": "Стол для подношений",
       "en": "Offering Display Table",
       "value": 0,
-      "recycles": {},
+      "recycles": {
+        "metal_parts": 10
+      },
       "found": [],
       "drops": []
     },
