@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:07:33Z",
+  "generated_at": "2026-12-10T18:14:11Z",
   "source": "Квесты и предметы: github.com/RaidTheory/arcraiders-data (MIT) и arctracker.io. Гайды и скриншоты: arcraiders.wiki (CC BY-SA 4.0). Карты и места: github.com/tyler45455/Arc-Raiders-hub (данные arcraiders.wiki, CC BY-SA 4.0). Игровые материалы © Embark Studios AB.",
   "maps": [
     {
@@ -1062,7 +1062,7 @@
         "Магнетрон: ищите в местах с лутом: Исход (Exodus).",
         "Регулятор потока: ищите в местах с лутом: Исход (Exodus)."
       ],
-      "wiki_url": "https://arcraiders.wiki/wiki/Snap_And_Salvage",
+      "wiki_url": "https://arcraiders.wiki/wiki/Snap_and_Salvage",
       "next": [
         "on_deaf_ears",
         "with_a_view"
@@ -12936,6 +12936,15 @@
       "drops": []
     },
     {
+      "id": "expired_override_code",
+      "name": "Устаревший код разблокировки",
+      "en": "Expired Override Code",
+      "value": 100,
+      "recycles": {},
+      "found": [],
+      "drops": []
+    },
+    {
       "id": "expired_pasta",
       "name": "Просроченные макароны",
       "en": "Expired Pasta",
@@ -13437,6 +13446,15 @@
       "found": [],
       "drops": [],
       "unlocks": "extended_shotgun_mag_iii"
+    },
+    {
+      "id": "exuvia",
+      "name": "Экзувий",
+      "en": "Exuvia",
+      "value": 5000,
+      "recycles": {},
+      "found": [],
+      "drops": []
     },
     {
       "id": "fabric",
@@ -13981,7 +13999,9 @@
         "advanced_arc_powercell": 2,
         "arc_circuitry": 2
       },
-      "found": [],
+      "found": [
+        "ARC"
+      ],
       "drops": []
     },
     {
@@ -14025,6 +14045,15 @@
       "found": [
         "Residential"
       ],
+      "drops": []
+    },
+    {
+      "id": "fulgurite",
+      "name": "Фульгурит",
+      "en": "Fulgurite",
+      "value": 5000,
+      "recycles": {},
+      "found": [],
       "drops": []
     },
     {
@@ -16298,6 +16327,15 @@
       "name": "Нашивка майора Айвы",
       "en": "Major Aiva's Patch",
       "value": 100,
+      "recycles": {},
+      "found": [],
+      "drops": []
+    },
+    {
+      "id": "malocchio",
+      "name": "Дурной глаз",
+      "en": "Malocchio",
+      "value": 5000,
       "recycles": {},
       "found": [],
       "drops": []
@@ -20681,6 +20719,15 @@
       "drops": []
     },
     {
+      "id": "storm_hut_override_code",
+      "name": "Код разблокировки укрытия от шторма",
+      "en": "Storm Hut Override Code",
+      "value": 0,
+      "recycles": {},
+      "found": [],
+      "drops": []
+    },
+    {
       "id": "studious_room",
       "name": "Исследовательская комната",
       "en": "Studious Room",
@@ -21044,6 +21091,15 @@
       "id": "sturdy_weapon_rack_design",
       "name": "Схема — Надежный стенд для оружия",
       "en": "Sturdy Weapon Rack Design",
+      "value": 5000,
+      "recycles": {},
+      "found": [],
+      "drops": []
+    },
+    {
+      "id": "sundog",
+      "name": "Ложное солнце",
+      "en": "Sundog",
       "value": 5000,
       "recycles": {},
       "found": [],
@@ -21498,6 +21554,15 @@
       "drops": []
     },
     {
+      "id": "taurus",
+      "name": "Телец",
+      "en": "Taurus",
+      "value": 5000,
+      "recycles": {},
+      "found": [],
+      "drops": []
+    },
+    {
       "id": "telemetry_transceiver",
       "name": "Телеметрический приемопередатчик",
       "en": "Telemetry Transceiver",
@@ -21688,6 +21753,15 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tiger_iron",
+      "name": "Железный тигровый глаз",
+      "en": "Tiger Iron",
+      "value": 5000,
+      "recycles": {},
+      "found": [],
+      "drops": []
     },
     {
       "id": "timeless_room",
