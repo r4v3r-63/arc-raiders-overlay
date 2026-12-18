@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:14:11Z",
+  "generated_at": "2026-12-18T09:38:27Z",
   "source": "Квесты и предметы: github.com/RaidTheory/arcraiders-data (MIT) и arctracker.io. Гайды и скриншоты: arcraiders.wiki (CC BY-SA 4.0). Карты и места: github.com/tyler45455/Arc-Raiders-hub (данные arcraiders.wiki, CC BY-SA 4.0). Игровые материалы © Embark Studios AB.",
   "maps": [
     {
@@ -7246,7 +7246,10 @@
       "steam_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3672641520#8797943",
       "guide": {
         "text": [
-          "На поле битвы у дамбы, у водонапорных башен, прямо рядом с одной из башен стоит квестовый ящик. В нём сдутый футбольный мяч."
+          "=== Items === On Dam Battlegrounds at the Water Towers, a quest objective box beside either goal gives you a Deflated Football. Also on Dam Battlegrounds, near the western goal, there's a bike that can be searched for a Bicycle Pump.",
+          "On Buried City, near either kiosk you can photograph for the quest, there is a bike you can search for a Bicycle Pump.",
+          "=== Photographs === On Dam Battlegrounds, the entire goal should be in the picture; either goal should work.",
+          "On Buried City, the magazines sit on waist-high stands, not the countertop. One kiosk is in Marano Park, the other is near Marano Station; either kiosk should work."
         ],
         "images": [
           {
@@ -13987,7 +13990,9 @@
       "en": "Frigate Diagnostic Node",
       "value": 3000,
       "recycles": {},
-      "found": [],
+      "found": [
+        "ARC"
+      ],
       "drops": []
     },
     {
@@ -17466,9 +17471,7 @@
       "en": "Pneumatic Actuator",
       "value": 5000,
       "recycles": {},
-      "found": [
-        "ARC"
-      ],
+      "found": [],
       "drops": []
     },
     {
