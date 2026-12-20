@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:38:27Z",
+  "generated_at": "2026-12-20T09:24:50Z",
   "source": "Квесты и предметы: github.com/RaidTheory/arcraiders-data (MIT) и arctracker.io. Гайды и скриншоты: arcraiders.wiki (CC BY-SA 4.0). Карты и места: github.com/tyler45455/Arc-Raiders-hub (данные arcraiders.wiki, CC BY-SA 4.0). Игровые материалы © Embark Studios AB.",
   "maps": [
     {
@@ -1733,7 +1733,35 @@
       ],
       "places": [],
       "steam_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3672641520#9369762",
-      "guide": null,
+      "guide": {
+        "text": [],
+        "images": [
+          {
+            "file": "guides/celeste_s_teenage_rebellion/320bc0a4a24b.jpg",
+            "caption": "Lookout Tower Map Location",
+            "source": "https://arcraiders.wiki/wiki/File:Celeste%27s_Teenage_Rebellion_Guide_1_-_Map.png",
+            "original": "https://arcraiders.wiki/w/images/1/1b/Celeste%27s_Teenage_Rebellion_Guide_1_-_Map.png"
+          },
+          {
+            "file": "guides/celeste_s_teenage_rebellion/c0110af45546.jpg",
+            "caption": "\"Transmit Location\" quest interaction",
+            "source": "https://arcraiders.wiki/wiki/File:Celeste%27s_Teenage_Rebellion_Guide_2_-_Interact.png",
+            "original": "https://arcraiders.wiki/w/images/c/c6/Celeste%27s_Teenage_Rebellion_Guide_2_-_Interact.png"
+          },
+          {
+            "file": "guides/celeste_s_teenage_rebellion/7b928fd49632.jpg",
+            "caption": "Old Raider Camp Map Location",
+            "source": "https://arcraiders.wiki/wiki/File:Celeste%27s_Teenage_Rebellion_Guide_3_-_Map.png",
+            "original": "https://arcraiders.wiki/w/images/c/ca/Celeste%27s_Teenage_Rebellion_Guide_3_-_Map.png"
+          },
+          {
+            "file": "guides/celeste_s_teenage_rebellion/497526f9a7df.jpg",
+            "caption": "\"Inspect Antenna\" quest interaction",
+            "source": "https://arcraiders.wiki/wiki/File:Celeste%27s_Teenage_Rebellion_Guide_4_-_Interact.png",
+            "original": "https://arcraiders.wiki/w/images/f/ff/Celeste%27s_Teenage_Rebellion_Guide_4_-_Interact.png"
+          }
+        ]
+      },
       "video_url": "https://www.youtube.com/results?search_query=ARC+Raiders+Celeste%27s+Teenage+Rebellion+quest+guide"
     },
     {
