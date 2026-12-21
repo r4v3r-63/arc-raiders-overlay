@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:24:50Z",
+  "generated_at": "2026-12-21T10:37:08Z",
   "source": "Квесты и предметы: github.com/RaidTheory/arcraiders-data (MIT) и arctracker.io. Гайды и скриншоты: arcraiders.wiki (CC BY-SA 4.0). Карты и места: github.com/tyler45455/Arc-Raiders-hub (данные arcraiders.wiki, CC BY-SA 4.0). Игровые материалы © Embark Studios AB.",
   "maps": [
     {
@@ -1759,6 +1759,24 @@
             "caption": "\"Inspect Antenna\" quest interaction",
             "source": "https://arcraiders.wiki/wiki/File:Celeste%27s_Teenage_Rebellion_Guide_4_-_Interact.png",
             "original": "https://arcraiders.wiki/w/images/f/ff/Celeste%27s_Teenage_Rebellion_Guide_4_-_Interact.png"
+          },
+          {
+            "file": "guides/celeste_s_teenage_rebellion/e51b2191f708.jpg",
+            "caption": "Large Antenna Map Location",
+            "source": "https://arcraiders.wiki/wiki/File:Celeste%27s_Teenage_Rebellion_Guide_5_-_Map.png",
+            "original": "https://arcraiders.wiki/w/images/a/ac/Celeste%27s_Teenage_Rebellion_Guide_5_-_Map.png"
+          },
+          {
+            "file": "guides/celeste_s_teenage_rebellion/1f704a663217.jpg",
+            "caption": "The Large Antenna overlooking the Harbor",
+            "source": "https://arcraiders.wiki/wiki/File:Celeste%27s_Teenage_Rebellion_Guide_6_-_Location.png",
+            "original": "https://arcraiders.wiki/w/images/7/75/Celeste%27s_Teenage_Rebellion_Guide_6_-_Location.png"
+          },
+          {
+            "file": "guides/celeste_s_teenage_rebellion/f521162abb7a.jpg",
+            "caption": "\"Weld\" and \"Enable the power\" quest interactions",
+            "source": "https://arcraiders.wiki/wiki/File:Celeste%27s_Teenage_Rebellion_Guide_7_-_Interact.png",
+            "original": "https://arcraiders.wiki/w/images/8/8f/Celeste%27s_Teenage_Rebellion_Guide_7_-_Interact.png"
           }
         ]
       },
@@ -3714,7 +3732,19 @@
         }
       ],
       "steam_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3672641520#8700091",
-      "guide": null,
+      "guide": {
+        "text": [
+          "• The Spaceport task requires you to approach the massive rocket thrusters immediately south-west of the Rocket Assembly building."
+        ],
+        "images": [
+          {
+            "file": "guides/greasing_her_palms/b349e040ee59.jpg",
+            "caption": "Optional spare Dam Surveillance Key at southmost entrance to Water Treatment",
+            "source": "https://arcraiders.wiki/wiki/File:Greasing_Her_Palms_-_Spare_Key.jpg",
+            "original": "https://arcraiders.wiki/w/images/6/65/Greasing_Her_Palms_-_Spare_Key.jpg"
+          }
+        ]
+      },
       "video_url": "https://www.youtube.com/results?search_query=ARC+Raiders+Greasing+Her+Palms+quest+guide"
     },
     {
